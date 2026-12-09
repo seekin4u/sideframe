@@ -106,6 +106,7 @@ you if a newer version exists. Download it from the releases page and run `./ins
 * Only your Mac's **main display** is shown. There are no extra virtual displays yet.
 * On-screen keyboards from other apps don't work in the tab yet.
 * Everything between your Mac and your Frame is encrypted and only works between devices you paired. See [SECURITY.md](SECURITY.md).
+* If you do not receive notifications on your Frame - check if MacOS has notifications turned on during sharing the display or mirroring (Settings -> Notifications -> Notifications Centre -> Show notifications when mirroring or sharing the display, Golden Gate 27.2.1)
 
 ## For developers
 
